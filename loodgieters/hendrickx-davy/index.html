@@ -6,6 +6,9 @@
 <title>Hendrickx Davy: voorbeeldsite | Sitelab</title>
 <meta name="description" content="Voorbeeldsite van Sitelab voor Hendrickx Davy.">
 <meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Hendrickx Davy: zo kan jullie website eruitzien">
+<meta property="og:description" content="Een voorbeeldsite die Sitelab maakte voor Hendrickx Davy in Asse.">
+<meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 32'%3E%3Cpath d='M12 1C12 1 2 13 2 20a10 10 0 0 0 20 0C22 13 12 1 12 1Z' fill='%23B8612B'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/800.css">
@@ -141,6 +144,15 @@
   }
   @media (max-width:480px){.steps ol{grid-template-columns:1fr}}
   @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+  .eyebrow{margin:0 0 .9rem;font:600 1.2rem/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#E9A57A}
+  .hero h1.name{font:800 clamp(2.8rem,7.5vw,6rem)/.92 var(--display);text-wrap:balance;overflow-wrap:break-word;
+    padding-bottom:.9rem;border-bottom:4px solid var(--copper);display:inline-block}
+  .tagline{font:600 clamp(1.4rem,2.6vw,1.9rem)/1.15 var(--display);margin:1.2rem 0 0;color:#fff}
+  .hero p.lead{margin-top:.9rem}
+  .stars{position:relative;display:inline-block;color:#8797A2;letter-spacing:2px;font-size:1.1rem;vertical-align:.1em}
+  .stars::before{content:"★★★★★";position:absolute;inset:0 auto 0 0;width:var(--w,100%);overflow:hidden;white-space:nowrap;color:#E0A100}
+  .logo{font-size:1.35rem}
 </style>
 </head>
 <body>
@@ -172,7 +184,9 @@
     </header>
     <div class="hero-body">
       <div>
-        <h1>Water waar het hoort. Warmte wanneer je het nodig hebt.</h1>
+        <p class="eyebrow">Sanitair en verwarming in Asse</p>
+        <h1 class="name">Hendrickx Davy</h1>
+        <p class="tagline">Water waar het hoort. Warmte wanneer je het nodig hebt.</p>
         <p class="lead">Je loodgieter voor sanitair, verwarming en herstellingen in Asse en de streek errond.</p>
         <div class="ctas">
           <a class="btn cu" href="#probleem">Wat is er aan de hand?</a>
@@ -236,7 +250,7 @@
     <h2 id="h-proj">Ons werk</h2>
     <p class="intro">Badkamers, ketels en installaties die we plaatsten.</p>
     <div class="ph">Hier komen jullie projectfoto's. Bezorg ze aan Sitelab en we zetten ze erop.</div>
-    <div class="reviews"><span class="stars" aria-hidden="true">★★★★★</span> <b>5,0 op Google</b> <span>1 review. Hier komen jouw beste reviews.</span></div>
+    <div class="reviews"><span class="stars" style="--w:100%" aria-hidden="true">★★★★★</span> <b>5,0 op Google</b> <span>1 review. Hier komen jouw beste reviews.</span></div>
   </div>
 </section>
 
